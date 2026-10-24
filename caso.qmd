@@ -1,0 +1,156 @@
+---
+title: "A natureza do direito de ação sob a ótica das teorias concreta e abstrata"
+lang: pt
+abnt-capa: true
+abnt-folha-rosto: false
+abnt-instituicao: "FACULDADE SUPREMO REDENTOR - FACSUR"
+abnt-curso: "Curso de Direito"
+abnt-subtitulo: ""
+abnt-autores:
+  - "Mirian de Jesus Alves"
+  - "Sivaldo Davi Pereira"
+abnt-dados:
+  - "Disciplina: Teoria Geral do Processo Civil"
+  - "Professor(a): Juliana Castro dos Santos"
+  - "Turma: Noturno, 2º período"
+  - "Data de entrega: 30/09/2026"
+abnt-local: "Pinheiro - MA"
+abnt-ano: "2026"
+abnt-numeracao: "1"
+abnt-numeracao-secoes: "1.1"
+abnt-sem-quebra-secoes: true
+format: abnt-typst
+---
+
+```{=typst}
+#import "_extensions/abnt/tipos/caso.typ": *
+
+#caso-cabecalho(
+  titulo: "A natureza do direito de ação sob a ótica das teorias concreta e abstrata",
+  nota-titulo: [Case apresentado à disciplina de Teoria Geral do Processo Civil da Faculdade Supremo Redentor – FACSUR.],
+  autores: (
+    ("Mirian de Jesus Alves", [Discente do 2º período do Curso de Direito - FACSUR.]),
+    ("Sivaldo Davi Pereira", [Discente do 2º período do Curso de Direito - FACSUR.]),
+    ("Juliana Castro dos Santos", [Docente da Faculdade Supremo Redentor, especialista.]),
+  ),
+)
+```
+
+# DESCRIÇÃO DO CASO
+
+Em uma tarde de janeiro, Mariana, uma jovem condutora, que trafegava com seu automóvel, colidiu com uma motocicleta, conduzida por Lucas, o qual atravessou o sinal vermelho em velocidade superior à permitida. O carro de Mariana sofreu danos materiais avaliados em R$ 10.000,00.
+
+No local, Lucas não apenas reconheceu sua responsabilidade pelo ocorrido diante das testemunhas, como também alegou não possuir recursos financeiros para arcar com o prejuízo. A situação, aparentemente, levaria a uma solução amigável, com o reconhecimento do dever de indenizar.
+
+Porém, semanas depois, Lucas contratou um advogado e ajuizou uma ação de indenização contra a própria vítima, pedindo o valor de R$ 5.000,00 para o conserto de seu veículo, pois tanto sabia que Mariana pertencia a uma família rica quanto sua motocicleta também foi danificada.
+
+Na petição inicial, o advogado de Lucas apenas apresentou o boletim de ocorrência — documento que não apontava quem havia avançado o sinal — e sustentou a tese [jurídica] de que o simples ajuizamento da demanda conferiria a Lucas o direito de obter uma decisão favorável, independentemente da realidade dos fatos.
+
+Diante disso, indaga-se: a ação proposta por Lucas deve ser extinta sem resolução de mérito, por carência de ação, ou deve prosseguir para julgamento de mérito, com análise da culpa ao final?
+
+
+# IDENTIFICAÇÃO E ANÁLISE DO CASO
+
+## Descrição das decisões possíveis
+
+A resolução do caso exige que antes se determine qual concepção teórica sobre o direito de ação deve ser adotada, pois a escolha entre a Teoria Concreta e a Teoria Abstrata altera o resultado do caso.
+
+Historicamente, a Teoria Imanentista ou Civilista, de Friedrich Carl von Savigny, sustentava que a ação não era um direito autônomo, mas o próprio direito material em movimento. A superação dessa premissa ocorreu com a Teoria Concreta, de Adolf Wach, que passou a reconhecer a ação como um direito público autônomo dirigido contra o Estado. Contudo, para Wach, esse direito ainda era condicionado à existência do direito material: “só tinha ação quem tinha o direito a um provimento favorável” (Souza et al., 2026, p. 198).
+
+O reconhecimento da autonomia da ação, contudo, não encerrou o debate. A definição exata da ‘ação’ é, conforme Câmara (2026, p. 148), “tema dos mais polêmicos, senão o mais polêmico de toda a ciência processual”. A grande controvérsia passou a ser, então, o embate entre a Teoria Concreta e a Teoria Abstrata; a qual, formulada por Heinrich Degenkolb e Alexander Plósz, compreende que a ação é igualmente autônoma, porém desvinculada do resultado da demanda, sendo, em essência, o direito de provocar a atuação do Estado-juiz (Câmara, 2026, p. 150). Nessa direção, Alvim sintetiza a evolução do tema ao afirmar que “a ação seria um direito subjetivo público, autônomo e abstrato, mas instrumentalmente conexo a uma pretensão de direito material” (2025, p. 116).
+
+Diante dessa análise, existem duas soluções juridicamente possíveis:
+
+```{=typst}
+#block(width: 100%)[
+  #set par(first-line-indent: (amount: 0pt, all: true), leading: 1.04em, spacing: 0pt, justify: true)
+  #pad(left: 0.5cm)[
+    #grid(columns: (1.4em, 1fr), gutter: 0pt, [a)], [Carência de ação: extinção do processo sem resolução de mérito;])
+    #v(0.55em)
+    #grid(columns: (1.4em, 1fr), gutter: 0pt, [b)], [Prosseguimento para julgamento de mérito: análise da culpa ao final.])
+  ]
+]
+```
+
+## Descrição dos argumentos
+
+### Carência de ação: extinção do processo sem resolução de mérito
+
+A tese da carência de ação — como conclusão do processo — parte da ideia de que o direito de ação não pode ser compreendido de forma dissociada do direito material que se pretende tutelar. Sob essa perspectiva, o processo movido por Lucas somente poderia prosseguir se ele efetivamente possuísse o direito que alega possuir. Como se depreende dos fatos, Lucas foi o causador do acidente; avançou o sinal vermelho e não possui qualquer direito à indenização por parte de Mariana. Faltaria-lhe, portanto, o próprio direito de agir.
+
+O art. 485, VI, do Código de Processo Civil de 2015, o qual prevê a extinção do processo sem resolução de mérito quando ausente a legitimidade ou o interesse processual (Brasil, 2015), e o art. 17 da mesma lei, ao dispor que “para postular em juízo é necessário ter interesse e legitimidade”, servem de base normativa para concluir que Lucas não teria interesse processual: não há utilidade na providência jurisdicional para quem não detém o direito material exigido.
+
+A carência de ação encontra sustentação doutrinária na Teoria Concreta da Ação, formulada por Adolf Wach no final do século XIX. Para o jurista alemão, a ação é autônoma em relação ao direito material, mas só existe quando o autor efetivamente possui o direito que invoca, de modo que a ação seria um direito a uma sentença favorável. Câmara (2026, p. 149) explica esse conceito com precisão, ao dizer que:
+
+> a ação só existia naqueles casos em que o resultado final do processo fosse favorável ao autor, pois apenas nos casos em que se reconhecesse a existência do direito material se reconheceria a existência do direito de ação.
+
+Portanto, a culpa no acidente de trânsito deveria ser analisada antes da admissão da demanda: somente assim seria possível verificar se Lucas seria titular do direito material alegado e, por consequência, da ação. Não reconhecida essa titularidade, o processo seria extinto sem resolução de mérito.
+
+No mesmo sentido, Souza et al. (2026, p. 198) examinam essa corrente e explicam que Wach concebia a ação como “um direito subjetivo público contra o Estado, mas dependente de uma sentença favorável”. Se o magistrado adotasse estritamente esse entendimento, a culpa seria apreciada antes mesmo da admissão da demanda, e Lucas seria declarado carente de ação.
+
+Ainda nessa linha, Alvim (2025, p. 106) destaca que, para os concretistas, a ação segue a natureza do direito material, e recorda a clássica proposição civilista: “Não há direito sem ação; não há ação sem direito; a ação segue a natureza do direito”. Ao aplicar essa proposição ao caso concreto, verifica-se que, se a ação segue a natureza do direito material e Lucas não detém o direito à indenização, tampouco detém o direito de ação, o que reforça a conclusão de que há carência de ação.
+
+Diante do exposto, confirma-se a tese de que — à luz da Teoria Concreta — o direito de ação não pode estar desvinculado do direito material. Como Lucas foi o causador do acidente e não detém o direito à indenização pretendida, falta-lhe o próprio direito de ação, configurando-se a carência de ação. Assim, a culpa no acidente deve ser apreciada antes da admissão da demanda e, não reconhecida a titularidade do direito material alegado, impõe-se a extinção do processo sem resolução de mérito, nos termos do art. 485, VI, do CPC/2015.
+
+### Prosseguimento para julgamento de mérito: análise da culpa ao final
+
+O prosseguimento para julgamento de mérito parte de uma ideia oposta: o direito de ação é um direito público subjetivo, autônomo e abstrato, que independe da existência do direito material alegado. Nesse sentido, o art. 5º, XXXV, da Constituição Federal de 1988 estabelece que “a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito” (Brasil, 1988), consagrando o princípio da inafastabilidade da jurisdição e o direito de ação como direito fundamental.
+
+Sob essa ótica, o direito de ação pertence a todos os indivíduos — independentemente de terem ou não razão. Nesse passo, o art. 17 do CPC/2015, ao exigir interesse e legitimidade, deve ser interpretado à luz da chamada teoria da asserção, técnica pela qual as condições da ação são aferidas com base apenas nas alegações da petição inicial, e não na análise do mérito.[^cam158] No caso, Lucas afirma ter direito à indenização; se essa afirmação for plausível, as condições da ação estão presentes e o processo deve prosseguir até o julgamento de mérito.
+
+Com efeito, a admissão da demanda encontra sustentação doutrinária na Teoria Abstrata da Ação, formulada por Heinrich Degenkolb e Alexander Plósz. Para esses autores, o direito de ação é um direito inerente à personalidade, sendo todos os indivíduos seus titulares. Nas palavras de Câmara (2026, p. 150):
+
+> o direito de ação seria, simplesmente, o direito de provocar a atuação do Estado-juiz. Em outros termos, para essa teoria a ação é o direito de se obter um provimento jurisdicional, qualquer que seja o seu teor.
+
+Aplicando essa concepção ao caso, Lucas pode não ter razão quanto à indenização — mas tem o direito de provocar a jurisdição e obter uma decisão de mérito. Souza et al. (2026, p. 199) explicam que a teoria abstrata partia da constatação de que quem provoca a atividade jurisdicional e perde a demanda ainda assim faz uso de um direito: a própria ação, que não depende de resultado favorável para ser exercida. Essa compreensão harmoniza-se com a síntese de Alvim (2025, p. 116), segundo a qual a ação é autônoma e abstrata, embora instrumentalmente vinculada ao direito material.
+
+A ação — nessa perspectiva — é dirigida ao Estado, que tem o dever de exercer a jurisdição sempre que o autor apresenta uma pretensão plausível. Câmara (2026, p. 320) acolhe a asserção como critério moderno de verificação das condições da ação, que devem ser examinadas no momento da propositura, de acordo com as alegações do autor na petição inicial. Retomando a hipótese, a veracidade dessa afirmação não pode ser analisada na fase de admissibilidade, mas apenas no mérito.
+
+Nessa linha, o Superior Tribunal de Justiça tem adotado a teoria da asserção, a exemplo do REsp 1.561.498/RJ, no qual a Corte declarou que:
+
+> As condições da ação, entre elas a legitimidade ad causam, devem ser avaliadas in statu assertionis, limitando-se ao exame do que está descrito na petição inicial, não cabendo ao Juiz, nesse momento, aprofundar-se em sua análise, sob pena de exercer um juízo de mérito (Brasil, 2016).
+
+Assim, o prosseguimento para julgamento de mérito produz efeito processual oposto ao da carência de ação: o processo de Lucas prossegue normalmente, e a análise da culpa no acidente de trânsito é reservada para a sentença, na qual o juiz decidirá pela procedência ou improcedência do pedido. Essa solução encontra respaldo na jurisprudência do STJ, acima citada, e na doutrina de Câmara (2026). O direito de ação é um direito fundamental de acesso à justiça, e condicioná-lo ao resultado da demanda seria incompatível com a garantia da inafastabilidade da jurisdição.
+
+Diante do exposto, confirma-se a tese de que — à luz da Teoria Abstrata da Ação e da teoria da asserção — o direito de ação é autônomo e abstrato, não se condicionando à existência do direito material alegado. Como Lucas afirma ter direito à indenização e essa afirmação é plausível, as condições da ação estão presentes, e o processo deve prosseguir para julgamento de mérito. A análise da culpa no acidente de trânsito é matéria de mérito, e não de admissibilidade, razão pela qual se impõe o regular processamento da demanda, em consonância com o art. 5º, XXXV, da CF/1988 e com a jurisprudência do STJ.
+
+## Descrição dos critérios e valores
+
+A solução do caso deve ser orientada pelos seguintes critérios e valores jurídicos:
+
+```{=typst}
+#block(width: 100%)[
+  #set par(first-line-indent: (amount: 0pt, all: true), leading: 1.04em, spacing: 0pt, justify: true)
+  #let item(marcador, corpo) = {
+    grid(columns: (1.4em, 1fr), gutter: 0pt, [#marcador], [#corpo])
+    v(0.55em)
+  }
+  #pad(left: 0.5cm)[
+    #item("a)", [Acesso à justiça: garantia de que todos possam provocar a jurisdição e obter uma resposta do Estado-juiz, independentemente do resultado da demanda. Fundamento: CF/1988, art. 5º, XXXV.])
+    #item("b)", [Autonomia do direito processual: independência do direito de ação em relação ao direito material discutido, sendo a ação um direito autônomo. Fundamento: Câmara (2026, p. 148-149).])
+    #item("c)", [Carência de ação: ausência de uma ou mais condições da ação, autorizando a extinção do processo sem resolução de mérito. Fundamento: CPC/2015, art. 485, VI.])
+    #item("d)", [Condições da ação: requisitos de legitimidade e interesse de agir para o regular exercício do direito de ação. Fundamento: CPC/2015, art. 17.])
+    #item("e)", [Direito de ação: direito público subjetivo de provocar a atuação do Estado-juiz. Fundamento: CF/1988, art. 5º, XXXV.])
+    #item("f)", [Inafastabilidade da jurisdição: garantia de que nenhuma lesão ou ameaça a direito será excluída da apreciação do Poder Judiciário. Fundamento: CF/1988, art. 5º, XXXV.])
+    #item("g)", [In statu assertionis: expressão latina que significa “no estado das afirmações”; as condições da ação são examinadas conforme o que foi alegado na petição inicial. Fundamento: Câmara (2026, p. 158).])
+    #item("h)", [Interesse de agir: condição da ação que verifica a utilidade e a necessidade da providência jurisdicional. Fundamento: CPC/2015, art. 17.])
+    #item("i)", [Legitimidade ad causam: condição da ação que verifica se o autor é titular do direito alegado e se o réu é o responsável pela lesão. Fundamento: CPC/2015, art. 17.])
+    #item("j)", [Teoria Abstrata da Ação: o direito de ação é autônomo, abstrato e independe do resultado da demanda. Fundamento: Degenkolb e Plósz (apud Câmara, 2026, p. 150).])
+    #item("k)", [Teoria Concreta da Ação: o direito de ação só existe quando o autor efetivamente possui o direito material que invoca. Fundamento: Wach (apud Câmara, 2026, p. 149).])
+    #item("l)", [Teoria da asserção: técnica pela qual as condições da ação são aferidas com base apenas nas afirmações da petição inicial, e não na análise do mérito. Fundamento: Brasil (2016).])
+  ]
+]
+```
+
+```{=typst}
+#abnt-bibliografia((
+  ref-livro("Alvim, J. E. Carreira", "Teoria Geral do Processo", "Rio de Janeiro", "Forense", "2025", edicao: "26. ed.", extra: "E-book. ISBN 9788530997267.", url: "https://integrada.minhabiblioteca.com.br/reader/books/9788530997267/", acesso: "30 set. 2026"),
+  ref-texto("Brasil. Código de Processo Civil", [BRASIL. *Código de Processo Civil.* Lei nº 13.105, de 16 de março de 2015. Diário Oficial da União, Brasília, 17 mar. 2015. Disponível em: https://www.planalto.gov.br. Acesso em: 30 set. 2026.]),
+  ref-lei("Constituição da República Federativa do Brasil de 1988", "Brasília", "Presidência da República", "1988", url: "https://www.planalto.gov.br", acesso: "30 set. 2026", formato: "livro"),
+  ref-juris("SUPERIOR TRIBUNAL DE JUSTIÇA (STJ)", "1.561.498/RJ", "Ministro Moura Ribeiro", "1º mar. 2016", "Diário da Justiça Eletrônico, Brasília, 7 mar. 2016", url: "https://www.stj.jus.br", acesso: "30 set. 2026"),
+  ref-livro("Câmara, Alexandre Freitas", "Manual de Direito Processual Civil", "Rio de Janeiro", "Atlas", "2026", edicao: "5. ed.", extra: "E-book. ISBN 9786559778294.", url: "https://integrada.minhabiblioteca.com.br/reader/books/9786559778294/", acesso: "30 set. 2026"),
+  ref-livro("Souza, André Pagani de; Caraciola, Andrea B.; Assis, Carlos Augusto de; et al.", "Teoria Geral do Processo Contemporâneo", "Rio de Janeiro", "Atlas", "2026", edicao: "8. ed.", extra: "E-book. ISBN 9786559778645.", url: "https://integrada.minhabiblioteca.com.br/reader/books/9786559778645/", acesso: "30 set. 2026"),
+), ordenar: false)
+```
+
+[^cam158]: Câmara (2026, p. 158) esclarece que, apesar do nome consagrado, “não se está aí diante de uma verdadeira teoria, mas de uma técnica para verificação da presença das ‘condições da ação’”; pois “asserção, como cediço, significa afirmação, e daí vem o nome desta técnica, pela qual as ‘condições da ação’ devem ser examinadas in statu assertionis, isto é, no estado das afirmações feitas pela parte em sua petição”.

@@ -1,0 +1,128 @@
+---
+title: "Elaboração de artigo científico:"
+lang: pt
+abnt-capa: true
+abnt-folha-rosto: false
+abnt-instituicao: "FACULDADE SUPREMO REDENTOR - FACSUR"
+abnt-curso: "Curso de Direito"
+abnt-subtitulo: "orientações gerais para pesquisadores iniciantes"
+abnt-autores:
+  - "Herbet Barreto"
+abnt-dados:
+  - "Disciplina: Metodologia científica"
+  - "Professor(a): Prof. Me. Anderson Corrêa Pereira"
+  - "Turma: Noturno, 2º período"
+  - "Data de entrega: 01/01/2026"
+abnt-local: "Pinheiro - MA"
+abnt-ano: "2026"
+abnt-numeracao: "1"
+abnt-numeracao-secoes: "1.1"
+abnt-sem-quebra-secoes: true
+format: abnt-typst
+---
+
+```{=typst}
+#import "_extensions/abnt/tipos/artigo.typ": *
+
+#artigo-cabecalho(
+  titulo: "Elaboração de artigo científico:",
+  subtitulo: "orientações gerais para pesquisadores iniciantes",
+  autores: (
+    ("Herbet Barreto", [Acadêmico do curso de Direito da instituição de ensino.]),
+    ("Prof. Me. Anderson Corrêa Pereira", [Professor da instituição de ensino.]),
+  ),
+)
+
+#artigo-resumo(palavras: [Palavras. Pesquisa. Tema.])[
+  O resumo é elemento obrigatório constituído de uma sequência de frases objetivas e não uma enumeração de tópicos, no mesmo idioma do trabalho, não se deve ultrapassar a 250 palavras, sintetizando o tema em questão, objetivo do estudo, problemática, método de pesquisa, a metodologia e a conclusão a que se chegou. Deve ter entre 200 a 250 palavras. Deve-se evitar frases longas e não se recorre a citações ou uso de qualquer tipo de ilustração (gráfico, tabela, fórmulas). Esse resumo deve ficar na primeira página em Fonte Times New Roman ou Arial 12, espaçamento simples (1,0) e justificado. Para as palavras-chave recomendamos um parágrafo único com 3 (três) a 5 (cinco) palavras separadas por ponto-e-vírgula, com a primeira letra de cada palavra em maiúsculo e finalizadas por ponto, conforme exemplo abaixo.
+]
+```
+
+# INTRODUÇÃO
+
+Na introdução, deve-se apresentar o tema do artigo e a problemática em que se insere e desenvolver os objetivos que se pretende atingir. Além disso, nesta parte do trabalho são realizadas descrições dos passos dados e dos procedimentos/recursos que foram utilizados no desenvolvimento de resultantes de pesquisa teórica (bibliográfica ou documental), de pesquisa de natureza empírica e relatos de experiência.
+
+Este documento está escrito de acordo com o modelo indicado para publicação do texto para o artigo, assim, serve de referência, ao mesmo tempo em que comenta os diversos aspectos da formatação. Observe as instruções e formate seu artigo de acordo com este padrão. A redação do artigo deve considerar o público ao qual se destina. A linguagem será gramaticalmente correta, precisa, coesa, coerente e, preferencialmente, em terceira pessoa ou utilizando a impessoalização textual.
+
+# ORIENTAÇÕES GERAIS SOBRE O REFERENCIAL TEÓRICO
+
+A seção de desenvolvimento constitui o núcleo central do texto, onde a ideia inicialmente introduzida é minuciosamente elaborada. Esta parte pode ser subdividida em várias seções ou subseções, conforme necessário, para detalhar e explicar as informações e procedimentos que compõem o estudo ou pesquisa.
+
+É fundamental manter uma lógica coesa ao longo da estrutura do texto, garantindo a coesão e coerência entre suas diferentes partes. O texto completo deve ter de 15 a 20 páginas (com referências). As margens devem ser: superior e esquerda 3,0 cm; inferior e direita 2,0 cm. Todas as páginas do documento devem ser numeradas no canto superior direito, conforme a política ABNT adotada neste pacote.
+
+O tamanho de página deve ser A4. O tipo de fonte para o texto deve ser escrito em Times New Roman ou Arial, tamanho 12. O título do artigo deve estar centralizado, tamanho 12 em negrito, com letras maiúsculas.
+
+O sistema de chamada das referências das citações diretas ou indiretas deve ser no formato autor-data (NBR 10520), sendo as notas de rodapé somente explicativas.
+
+## Uso de normativas para fundamentar o trabalho acadêmico
+
+No campo do Direito, a menção às normas jurídicas é fundamental para conferir legitimidade, precisão e rigor científico à pesquisa. Isso porque o Direito se estrutura, em grande medida, a partir de leis, códigos, jurisprudências e princípios normativos que orientam a interpretação e a aplicação das regras jurídicas. Ao referenciar essas normas, o pesquisador demonstra domínio técnico do ordenamento jurídico e fundamenta seus argumentos em bases reconhecidas, evitando opiniões meramente subjetivas. Além disso, a utilização adequada das normas permite situar o problema investigado dentro do contexto legal vigente, contribuindo para análises mais consistentes, críticas e alinhadas com a realidade jurídica.
+
+# CITAÇÃO COM REQUISITO ANTIPLÁGIO
+
+O uso adequado de citações curtas e longas é um requisito essencial na elaboração de trabalhos acadêmicos, especialmente como forma de prevenir diferentes tipos de plágio. Esse requisito não é mera formalidade, mas evidencia ao leitor quais ideias pertencem ao autor do trabalho e quais foram extraídas de outras fontes. Ao utilizar corretamente esses recursos, o estudante evita práticas como o plágio direto, quando se copia literalmente um trecho sem indicação de autoria, e o plágio indireto, quando se parafraseia sem dar crédito à fonte original. Além disso, o uso rigoroso das citações contribui para a transparência, a ética acadêmica e a credibilidade do texto, demonstrando respeito à produção intelectual alheia e compromisso com a integridade científica.
+
+## Citação indireta
+
+As citações indiretas são aquelas em que o autor do trabalho faz apenas menção às ideias da fonte consultada, utilizando suas próprias palavras. Elas devem ter a indicação da fonte consultada, mas sem especificar a página (Gil, 2011). É importante destacar, conforme exemplo apresentado neste parágrafo, que o nome do autor apresenta-se apenas com a primeira letra em maiúsculo.
+
+## Citação direta curta
+
+As citações curtas, geralmente com até três linhas, devem ser incorporadas ao parágrafo, entre aspas, sempre acompanhadas da devida referência ao autor.
+
+As citações curtas diretas são incluídas no texto destacadas entre aspas, precedidas ou sucedidas da indicação de autoria. “Quando for necessário especificar no texto a página da fonte consultada, esta deverá seguir a data, separada por vírgula e precedida de ‘p.’” (Gil, 2011, p. 189).
+
+## Citação direta longa
+
+Já as citações longas, com mais de três linhas, devem ser apresentadas em bloco destacado, com recuo, fonte menor e sem aspas, conforme as normas técnicas vigentes. Conforme Gil (2011, p. 189), a fonte original não faz menção à formatação da citação:
+
+> As citações curtas devem ser inseridas no texto entre aspas, como nos exemplos citados. Citações mais longas, porém, devem vir afastadas da margem e com fonte em tamanho menor, justificado, espaçamento simples e recuo de 4 cm em relação à margem esquerda.
+
+Uma informação muito importante é que nunca se deve inserir uma citação direta longa sem fazer comentário sobre ela. É preciso que o autor do trabalho comente no parágrafo seguinte a ideia apresentada na citação, valorizando o pensamento do autor citado e enriquecendo a discussão.
+
+No caso de citação de normas, deve-se preferir a manutenção da formatação da norma no original, como no exemplo da Lei nº 9.610/1988, que trata sobre direitos autorais:
+
+```{=typst}
+#block(inset: (left: 4cm), width: 100%)[
+  #set text(size: 10pt)
+  #set par(first-line-indent: (amount: 0pt, all: true), leading: 1em, spacing: 0pt, justify: true)
+  Art. 46. Não constitui ofensa aos direitos autorais:#linebreak()
+  I – a reprodução:#linebreak()
+  #pad(left: 1.4em)[
+    #grid(columns: (1.4em, 1fr), gutter: 0pt,
+      [a)], [na imprensa diária ou periódica, de notícia ou de artigo informativo, publicado em diários ou periódicos, com a menção do nome do autor, se assinados, e da publicação de onde foram transcritos;],
+      [b)], [em diários ou periódicos, de discursos pronunciados em reuniões públicas de qualquer natureza;],
+    )
+  ]
+  #linebreak()
+  […]#linebreak()
+  II – a reprodução, em um só exemplar de pequenos trechos, para uso privado do copista, desde que feita por este, sem intuito de lucro;#linebreak()
+  III – a citação em livros, jornais, revistas ou qualquer outro meio de comunicação, de passagens de qualquer obra, para fins de estudo, crítica ou polêmica, na medida justificada para o fim a atingir, indicando-se o nome do autor e a origem da obra;#linebreak()
+  IV – o apanhado de lições em estabelecimentos de ensino por aqueles a quem elas se dirigem, vedada sua publicação, integral ou parcial, sem autorização prévia e expressa de quem as ministrou;#linebreak()
+  […]#linebreak()
+  VII – a utilização de obras literárias, artísticas ou científicas para produzir prova judiciária ou administrativa;#linebreak()
+  […] (Brasil, 1998, p. 1).
+]
+```
+
+
+Note-se que, nesta citação direta, obedeceu-se à sequência de tópicos apresentados na lei original, como parágrafos, incisos e alíneas, sempre iniciando na próxima linha. Ainda nesta citação, o autor usou reticências e colchetes para indicar a subtração de trecho do texto original que não é importante para este trabalho.
+
+# CONSIDERAÇÕES FINAIS
+
+Parte em que se apresentam as conclusões correspondentes aos objetivos e hipóteses propostos. Após a análise e discussão dos resultados, são apresentadas as conclusões e as descobertas do texto, evidenciando com clareza e objetividade as deduções extraídas dos resultados obtidos ou apontadas ao longo da discussão do assunto. Neste momento são relacionadas as diversas ideias desenvolvidas ao longo do trabalho, em um processo de síntese dos principais resultados, com os comentários do autor e as contribuições trazidas pela pesquisa.
+
+Cabe ainda lembrar que a conclusão é um fechamento do trabalho estudado, respondendo às hipóteses enunciadas e aos objetivos do estudo, apresentados na introdução, sem inclusão de dados novos que não tenham sido apresentados anteriormente.
+
+```{=typst}
+#abnt-bibliografia((
+  ref-texto("ABNT NBR 10520", [ABNT. *ABNT NBR 10520:* informação e documentação: citações em documentos: apresentação. Rio de Janeiro: ABNT, 2023.]),
+  ref-texto("ABNT NBR 14724", [ABNT. *ABNT NBR 14724:* informação e documentação: trabalhos acadêmicos: apresentação. 3. ed. Rio de Janeiro: ABNT, 2011.]),
+  ref-texto("ABNT NBR 6022", [ABNT. *ABNT NBR 6022:* informação e documentação: artigo em publicação periódica técnica e/ou científica: apresentação. 2. ed. Rio de Janeiro: ABNT, 2018.]),
+  ref-texto("ABNT NBR 6023", [ABNT. *ABNT NBR 6023:* informação e documentação: referências: elaboração. 2. ed. Rio de Janeiro: ABNT, 2018.]),
+  ref-texto("ABNT NBR 6024", [ABNT. *ABNT NBR 6024:* informação e documentação: numeração progressiva das seções de um documento: apresentação. 2. ed. Rio de Janeiro: ABNT, 2012.]),
+  ref-texto("ABNT NBR 6028", [ABNT. *ABNT NBR 6028:* informação e documentação: resumo, resenha e recensão: apresentação. 2. ed. Rio de Janeiro: ABNT, 2021.]),
+  ref-lei("Lei nº 9.610, de 19 de fevereiro de 1998. Altera, atualiza e consolida a legislação sobre direitos autorais", "Brasília", "Diário Oficial da União", "20 fev. 1998"),
+  ref-livro("Gil, Antônio Carlos", "Métodos e técnicas da pesquisa social", "São Paulo", "Atlas", "2011", edicao: "6. ed."),
+), ordenar: false)
+```

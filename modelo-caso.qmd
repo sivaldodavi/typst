@@ -1,0 +1,84 @@
+---
+# ===================== PREENCHA OS DADOS ABAIXO =====================
+title: "TÍTULO DO CASE"
+lang: pt
+
+# Capa automática (uma página)
+abnt-capa: true
+abnt-folha-rosto: false
+abnt-instituicao: "FACULDADE SUPREMO REDENTOR - FACSUR"
+abnt-curso: "Curso de Direito"
+abnt-subtitulo: ""
+abnt-autores:
+  - "Nome do(a) autor(a) 1"
+  - "Nome do(a) autor(a) 2"
+abnt-dados:
+  - "Disciplina: (nome da disciplina)"
+  - "Professor(a): (nome do professor)"
+  - "Turma: (turma e período)"
+  - "Data de entrega: (dd/mm/aaaa)"
+abnt-local: "Pinheiro - MA"
+abnt-ano: "2026"
+
+# Numeração: "1" = numera tudo após a capa; "none" = sem números
+abnt-numeracao: "1"
+abnt-numeracao-secoes: "1.1"
+abnt-sem-quebra-secoes: true
+
+format: abnt-typst
+---
+
+```{=typst}
+#import "_extensions/abnt/tipos/caso.typ": *
+
+#caso-cabecalho(
+  titulo: "TÍTULO DO CASE",
+  nota-titulo: [Case apresentado à disciplina de (nome da disciplina) da Faculdade Supremo Redentor – FACSUR.],
+  autores: (
+    ("Nome do(a) autor(a) 1", [Discente do 2º período do Curso de Direito - FACSUR.]),
+    ("Nome do(a) autor(a) 2", [Discente do 2º período do Curso de Direito - FACSUR.]),
+    ("Nome do(a) professor(a)", [Docente da Faculdade Supremo Redentor, especialista.]),
+  ),
+)
+```
+
+# DESCRIÇÃO DO CASO
+
+Descreva o caso em 3 a 6 parágrafos. Termine com a pergunta problema:
+"Diante disso, indaga-se: [pergunta]?"
+
+# IDENTIFICAÇÃO E ANÁLISE DO CASO
+
+## Descrição das decisões possíveis
+
+Apresente o embasamento teórico que fundamenta as duas soluções possíveis e liste-as:
+
+a) Solução A: [descrição];
+
+b) Solução B: [descrição].
+
+## Descrição dos argumentos
+
+### [Tese A]
+
+Argumente a favor da Solução A, com fundamento legal, doutrinário e jurisprudencial.
+
+### [Tese B]
+
+Argumente a favor da Solução B, com fundamento legal, doutrinário e jurisprudencial.
+
+## Descrição dos critérios e valores
+
+A solução do caso deve ser orientada pelos seguintes critérios e valores jurídicos:
+
+a) [Critério 1]: [explicação]. Fundamento: [norma ou doutrina].
+
+b) [Critério 2]: [explicação]. Fundamento: [norma ou doutrina].
+
+```{=typst}
+#abnt-bibliografia((
+  ref-livro("Sobrenome, Nome", "Título da obra", "Cidade", "Editora", "2025", edicao: "2. ed.", url: "https://...", acesso: "30 set. 2026"),
+  ref-lei("Lei nº 13.105, de 16 de março de 2015. Institui o Código de Processo Civil", "Brasília", "Diário Oficial da União", "17 mar. 2015", url: "https://www.planalto.gov.br", acesso: "30 set. 2026"),
+  ref-juris("SUPERIOR TRIBUNAL DE JUSTIÇA (STJ)", "1.561.498/RJ", "Ministro Moura Ribeiro", "1º mar. 2016", "Diário da Justiça Eletrônico, Brasília, 7 mar. 2016", url: "https://www.stj.jus.br", acesso: "30 set. 2026"),
+), ordenar: false)
+```

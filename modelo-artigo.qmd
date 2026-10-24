@@ -1,0 +1,69 @@
+---
+# ===================== PREENCHA OS DADOS ABAIXO =====================
+title: "TÍTULO DO ARTIGO:"
+lang: pt
+
+abnt-capa: true
+abnt-folha-rosto: false
+abnt-instituicao: "FACULDADE SUPREMO REDENTOR - FACSUR"
+abnt-curso: "Curso de Direito"
+abnt-subtitulo: "subtítulo, se houver"
+abnt-autores:
+  - "Nome do(a) autor(a)"
+abnt-dados:
+  - "Disciplina: (nome da disciplina)"
+  - "Professor(a): (nome do professor)"
+  - "Turma: (turma e período)"
+  - "Data de entrega: (dd/mm/aaaa)"
+abnt-local: "Pinheiro - MA"
+abnt-ano: "2026"
+
+abnt-numeracao: "1"
+abnt-numeracao-secoes: "1.1"
+abnt-sem-quebra-secoes: true
+
+format: abnt-typst
+---
+
+```{=typst}
+#import "_extensions/abnt/tipos/artigo.typ": *
+
+#artigo-cabecalho(
+  titulo: "TÍTULO DO ARTIGO:",
+  subtitulo: "subtítulo, se houver",
+  autores: (
+    ("Nome do(a) autor(a)", [Acadêmico do curso de Direito da instituição de ensino.]),
+    ("Prof.(a) responsável", [Professor da instituição de ensino.]),
+  ),
+)
+
+#artigo-resumo(palavras: [Palavras. Pesquisa. Tema.])[
+  Resumo com 200 a 250 palavras, parágrafo único, sem citações nem ilustrações, sintetizando tema, objetivo, problemática, método e conclusão.
+]
+```
+
+# INTRODUÇÃO
+
+Apresente o tema, a problemática, os objetivos e os procedimentos adotados.
+
+# DESENVOLVIMENTO
+
+## [Subtítulo]
+
+Desenvolva o argumento com base em doutrina, jurisprudência e legislação, citando conforme a NBR 10520 (autor-data).
+
+## [Subtítulo]
+
+Continue o desenvolvimento.
+
+# CONSIDERAÇÕES FINAIS
+
+Retome os principais pontos, sem apresentar dados novos.
+
+```{=typst}
+#abnt-bibliografia((
+  ref-livro("Sobrenome, Nome", "Título da obra", "Cidade", "Editora", "2025", edicao: "2. ed."),
+  ref-artigo("Sobrenome, Nome", "Título do artigo", "Revista de Direito", "Brasília", "jul./dez. 2024", volume: "3", paginas: "10-25"),
+  ref-lei("Lei nº 9.610, de 19 de fevereiro de 1998. Altera, atualiza e consolida a legislação sobre direitos autorais", "Brasília", "Diário Oficial da União", "20 fev. 1998", url: "https://www.planalto.gov.br", acesso: "30 set. 2026"),
+), ordenar: false)
+```

@@ -1,0 +1,86 @@
+---
+# ===================== PREENCHA OS DADOS ABAIXO =====================
+title: "TÍTULO DO PROJETO"
+lang: pt
+
+abnt-capa: true
+abnt-folha-rosto: false
+abnt-instituicao: "FACULDADE SUPREMO REDENTOR - FACSUR"
+abnt-curso: "Curso de Direito"
+abnt-subtitulo: "subtítulo, se houver"
+abnt-autores:
+  - "Nome do(a) estudante"
+abnt-dados:
+  - "Disciplina: (nome da disciplina)"
+  - "Professor(a): (nome do professor)"
+  - "Turma: (turma e período)"
+  - "Data de entrega: (dd/mm/aaaa)"
+abnt-local: "Pinheiro - MA"
+abnt-ano: "2026"
+
+abnt-numeracao: "1"
+abnt-numeracao-secoes: "1.1"
+abnt-sem-quebra-secoes: true
+
+format: abnt-typst
+---
+
+```{=typst}
+#import "_extensions/abnt/tipos/projeto.typ": *
+
+#pagina-identificacao-projeto(
+  instituicao: "FACULDADE SUPREMO REDENTOR - FACSUR",
+  titulo: "PROJETO DE PAPER",
+  periodo: "2º PERÍODO - NOTURNO",
+  disciplina: "(nome da disciplina)",
+  professor: "(nome do professor)",
+  aluno: "(nome do aluno)",
+)
+```
+
+# TEMA
+
+Assunto a ser tratado, em uma ou duas palavras.
+
+# TÍTULO E DELIMITAÇÃO
+
+Título claro e delimitado em tempo e espaço, relacionado ao problema (não repetição).
+
+# PROBLEMA
+
+Breve contextualização seguida de pergunta problematizadora.
+
+# HIPÓTESE
+
+Resposta provável ao problema, fundamentada na literatura.
+
+# JUSTIFICATIVA
+
+Relevância acadêmica, científica e social; motivos da escolha do tema; contribuições.
+
+# OBJETIVOS
+
+## Objetivo Geral
+
+Verbo no infinitivo (ex.: ANALISAR) + finalidade central.
+
+## Objetivos Específicos
+
+1. [Verbo no infinitivo] + etapa 1.
+2. [Verbo no infinitivo] + etapa 2.
+3. [Verbo no infinitivo] + etapa 3.
+
+# REFERENCIAL TEÓRICO
+
+Apresentação das teorias e pesquisas que subsidiarão o estudo, em tópicos.
+
+# METODOLOGIA
+
+Tipo de pesquisa, abordagem, técnicas de coleta e forma de análise.
+
+```{=typst}
+#abnt-bibliografia((
+  ref-livro("Sobrenome, Nome", "Título da obra", "Cidade", "Editora", "2025", edicao: "2. ed."),
+  ref-lei("Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais", "Brasília", "Diário Oficial da União", "15 ago. 2018", url: "https://www.planalto.gov.br", acesso: "30 set. 2026"),
+), ordenar: false)
+```

@@ -1,0 +1,9 @@
+project:
+  type: default
+  render:
+    - modelo-caso.qmd
+    - modelo-artigo.qmd
+    - modelo-projeto.qmd
+    - caso.qmd
+    - artigo.qmd
+    - projeto.qmd

@@ -1,0 +1,75 @@
+---
+title: "Título do trabalho"
+lang: pt
+abnt-capa: true
+abnt-folha-rosto: false
+abnt-instituicao: "FACULDADE SUPREMO REDENTOR - FACSUR"
+abnt-curso: "Curso de Direito"
+abnt-subtitulo: ""
+abnt-autores:
+  - "Nome completo do aluno/grupo"
+abnt-dados:
+  - "Disciplina: [Nome da disciplina]"
+  - "Professor(a): Dr. Eduardo Vasconcelos"
+  - "Turma: Noturno, 2º período"
+  - "Data de entrega: [dd/mm/aaaa]"
+abnt-local: "Pinheiro - MA"
+abnt-ano: "Ano"
+abnt-numeracao: "1"
+abnt-numeracao-secoes: "1.1"
+abnt-sem-quebra-secoes: true
+format: abnt-typst
+---
+
+```{=typst}
+#import "_extensions/abnt/tipos/projeto.typ": *
+
+#pagina-identificacao-projeto(
+  instituicao: "FACULDADE SUPREMO REDENTOR - FACSUR",
+  titulo: "PROJETO DE PAPER",
+  periodo: "2º PERÍODO - NOTURNO",
+  disciplina: "[Nome da disciplina]",
+  professor: "[Nome do docente]",
+  aluno: "[Nome do discente]",
+)
+```
+
+# TEMA
+
+É o assunto a ser tratado no artigo, normalmente constituído de uma ou duas palavras.
+
+# TÍTULO E DELIMITAÇÃO
+
+O título precisa ser claro, conciso, bem caracterizado e com limites bem delimitados em termos de tempo e espaço. É importante que esteja diretamente relacionado ao problema/tema, porém, não é uma repetição destes.
+
+# PROBLEMA
+
+Breve texto com uma contextualização do problema de pesquisa, seguido de uma pergunta problematizadora.
+
+# HIPÓTESE
+
+Conforme Marcone e Lakatos (2022, p. 143), uma vez formulado o problema, com a certeza de ser cientificamente válido, propõe-se uma resposta suposta, provável e provisória, isto é, uma hipótese. Ambos, problemas e hipóteses, são enunciados de relações entre variáveis (fatos, fenômenos); a diferença reside em que o problema constitui sentença interrogativa e a hipótese, sentença afirmativa.
+
+# JUSTIFICATIVA
+
+Exposição da relevância da pesquisa, dos motivos que a justificam, o contexto do problema/tema, as contribuições da pesquisa e o modo que se deu a escolha pessoal do objeto de pesquisa.
+
+# OBJETIVOS GERAIS E ESPECÍFICOS
+
+Apenas um objetivo geral, decorrente do tema delimitado, e dois ou três objetivos específicos que serão as etapas utilizadas para cumprir o objetivo geral.
+
+Lembre-se de que para cada objetivo deve ser usado apenas um verbo no infinitivo, por exemplo, “ANALISAR”.
+
+# REFERENCIAL TEÓRICO
+
+Apresentação, em linhas gerais, das teorias e das pesquisas que subsidiarão seu estudo. Deve-se fazer a apresentação em tópicos e em linhas gerais, de acordo com a teoria ou obra que se pretende utilizar no trabalho. Se seu paper for um trabalho de revisão de literatura, este item deverá desenvolver teoricamente seus objetivos.
+
+# METODOLOGIA
+
+Apresentar, sucintamente, o caminho metodológico a ser percorrido para o desenvolvimento de sua pesquisa. É importante que indique como está planejando o levantamento bibliográfico.
+
+# REFERÊNCIAS
+
+Apresentar os livros, revistas, sites ou outras fontes que foram citadas em seu texto, classificando-as em ordem alfabética.
+
+O aluno deverá conferir absoluta prioridade à bibliografia disponível na biblioteca virtual da FACSUR.
